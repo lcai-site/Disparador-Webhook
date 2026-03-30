@@ -1,0 +1,5 @@
+{
+  "name": "Disparador de Webhook",
+  "description": "Aplicativo para disparar payloads JSON para webhooks configuráveis.",
+  "requestFramePermissions": []
+}
